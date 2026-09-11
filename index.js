@@ -119,6 +119,7 @@ const idsTablas = [
   { placa: "F4P-710", imei: "351510090686752" },
   { placa: "VAD-871", imei: "867144061042246" },
   { placa: "CJI-734", imei: "867144061051270" },
+  { placa: "AAC-911", imei: "867144060997325" },
 ];
 
 // Enviar cada 30 segundos
